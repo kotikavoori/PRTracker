@@ -1,0 +1,5 @@
+{
+  "name": "Engineering Excellence PR Tracker",
+  "description": "A high-performance dashboard for Engineering Managers to track GitHub Pull Request metrics, cycle times, and review performance with AI-powered bottleneck analysis.",
+  "requestFramePermissions": []
+}
